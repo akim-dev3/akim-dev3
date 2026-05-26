@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ilya 👋
 
-<!--
-**akim-dev3/akim-dev3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer focused on building clean, functional web products — from pixel-perfect frontends to Python backends and automation scripts.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend**
+`HTML` `CSS` `JavaScript` `Bootstrap` `Figma`
+
+**Backend & Automation**
+`Python` `FastAPI` `REST API` `Telegram Bots`
+
+**Tools**
+`Docker` `Git` `VS Code`
+
+## 🚀 What I Build
+
+- Landing pages & business websites (Figma → production)
+- Web applications & SPAs
+- Telegram bots & automation scripts
+- Python backends & REST APIs
+
+## 📬 Contact
+
+- Telegram: [@kitazuna_prime](https://t.me/kitazuna_prime)
+- Email: akimowiljagg@gmail.com
+
+---
+
+*Open for freelance projects. Fast delivery, clean code, real results.*
